@@ -1,0 +1,15 @@
+{
+  "name": "pruebascy",
+  "version": "1.0.0",
+  "description": "Pruebas iniciales en cypress",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Oscar Espinosa",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.18.0"
+  }
+}
