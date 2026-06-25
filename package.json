@@ -4,7 +4,7 @@
   "description": "Pruebas iniciales en cypress",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "e2n": "cypress open"
   },
   "author": "Oscar Espinosa",
   "license": "ISC",
