@@ -4,7 +4,10 @@
   "description": "Pruebas iniciales en cypress",
   "main": "index.js",
   "scripts": {
-    "e2n": "cypress open"
+    "e2n": "cypress open",
+    "video": "cypress run",
+    "form": "cypress run --spec cypress/e2e/Formulario.cy.js",
+    "list": "cypress run --spec cypress/e2e/ListaSeries.cy.js"
   },
   "author": "Oscar Espinosa",
   "license": "ISC",
